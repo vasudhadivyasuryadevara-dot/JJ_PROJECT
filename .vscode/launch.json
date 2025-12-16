@@ -1,0 +1,26 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run - ScanDir (src)",
+      "request": "launch",
+      "mainClass": "jj.main.CodeMetricsReporter",
+      "args": "ScanDir ${workspaceFolder}/src"
+    },
+    {
+      "type": "java",
+      "name": "Run - Summarize (src)",
+      "request": "launch",
+      "mainClass": "jj.main.CodeMetricsReporter",
+      "args": "Summarize ${workspaceFolder}/src"
+    },
+    {
+      "type": "java",
+      "name": "Run - Export (src)",
+      "request": "launch",
+      "mainClass": "jj.main.CodeMetricsReporter",
+      "args": "Export ${workspaceFolder}/src"
+    }
+  ]
+}
